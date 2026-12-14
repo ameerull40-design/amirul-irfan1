@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Azfar Nabil bin Shahfian</title>
+  <meta name="description" content="A video and photos from the portfolio of Azfar Nabil bin Shahfian.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6fb1'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='black' font-family='Arial' font-weight='700'%3EAN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Current time zone + live clock (uses the visitor's own device time zone) -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="tb-tz"><i class="live-dot" aria-hidden="true"></i><span>Time zone: <b id="clock-tz">detectingâ€¦</b></span></span>
+      <span class="tb-time"><span class="tb-date" id="clock-date"></span><b id="clock-time">--:--:--</b></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="index.html" class="brand" aria-label="Azfar Nabil — home">
+        <span class="brand-mark">AN</span>
+        <span class="brand-name">Azfar Nabil</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="achievement.html">Achievement</a></li>
+        <li><a href="gallery.html" class="active" aria-current="page">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="container page-hero">
+      <span class="eyebrow reveal">Gallery</span>
+      <h1 class="reveal d1">Photos and <span class="grad-text">memories</span></h1>
+      <p class="reveal d2">Press play, or click any photo to view it larger.</p>
+    </section>
+
+    <!-- ================= VIDEO =================
+         The video is:  video/azfar-flower-boy.mp4
+         The picture shown before it plays is:  images/flower-boy-poster.jpg  -->
+    <section class="section tight">
+      <div class="container">
+        <div class="video-card video-card-portrait reveal">
+          <div class="video-wrap">
+            <video id="flowerVideo" controls preload="metadata" playsinline poster="images/flower-boy-poster.jpg">
+              <source src="video/azfar-flower-boy.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <div class="video-fallback" hidden>
+              <div>
+                <strong>Your video goes here</strong>
+                <span>Save it as <code>video/azfar-flower-boy.mp4</code> and refresh the page.</span>
+              </div>
+            </div>
+          </div>
+          <div class="video-caption">
+            <h2>Azfar Flower Boy</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PHOTOS ================= -->
+    <section class="section" style="padding-top: 30px;">
+      <div class="container">
+        <div class="gallery gallery-masonry">
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-01.webp"><img src="images/gallery-01.webp" alt="Bouquet of handmade red and pink lilies" loading="lazy" width="810" height="1080"></div>
+            <figcaption>Red and pink bouquet</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-02.png"><img src="images/gallery-02.png" alt="Sitting among red seats in a hall" loading="lazy" width="1280" height="854"></div>
+            <figcaption>In the hall</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-03.webp"><img src="images/gallery-03.webp" alt="Group selfie with friends at a food stall" loading="lazy" width="1080" height="810"></div>
+            <figcaption>With the gang</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-04.webp"><img src="images/gallery-04.webp" alt="Selfie with a pink and white handmade bouquet" loading="lazy" width="810" height="1080"></div>
+            <figcaption>Flower boy</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-05.webp"><img src="images/gallery-05.webp" alt="Selfie on a bus while a friend sleeps behind" loading="lazy" width="810" height="1080"></div>
+            <figcaption>On the bus</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-06.webp"><img src="images/gallery-06.webp" alt="Two thumbs up on a street at night" loading="lazy" width="1280" height="960"></div>
+            <figcaption>Thumbs up</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-07.webp"><img src="images/gallery-07.webp" alt="Three runners with their Strava distance and pace" loading="lazy" width="792" height="1080"></div>
+            <figcaption>Night run</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-08.webp"><img src="images/gallery-08.webp" alt="Large bouquet of handmade blue and white flowers" loading="lazy" width="810" height="1080"></div>
+            <figcaption>Blue bouquet</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-09.webp"><img src="images/gallery-09.webp" alt="Four friends holding up their medals" loading="lazy" width="1080" height="810"></div>
+            <figcaption>Medal day</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-10.webp"><img src="images/gallery-10.webp" alt="Selfie in a small mirror" loading="lazy" width="700" height="1280"></div>
+            <figcaption>Mirror selfie</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-11.png"><img src="images/gallery-11.png" alt="Standing in an office in a shirt and tie" loading="lazy" width="657" height="1080"></div>
+            <figcaption>Dressed up</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-12.webp"><img src="images/gallery-12.webp" alt="Six friends after a colour run" loading="lazy" width="810" height="1080"></div>
+            <figcaption>Colour run crew</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-13.webp"><img src="images/gallery-13.webp" alt="Selfie with a friend, both wet after a run" loading="lazy" width="1280" height="960"></div>
+            <figcaption>After the run</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-14.webp"><img src="images/gallery-14.webp" alt="Three runners in sunglasses posing before a race" loading="lazy" width="810" height="1080"></div>
+            <figcaption>Race ready</figcaption>
+          </figure>
+          <figure class="g-item reveal">
+            <div class="photo" data-file="images/gallery-15.webp"><img src="images/gallery-15.webp" alt="Group selfie under a bamboo shelter by a river" loading="lazy" width="1080" height="810"></div>
+            <figcaption>By the river</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-stack">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="achievement.html">Achievement</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="copyright">Copyright &copy; <span id="year">2026</span> &middot; Made by <strong>Amirul Irfan Hang Kasturi</strong></p>
+      <p class="copyright-sub">Developed to fulfill the requirement of <strong>IMD318</strong>.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

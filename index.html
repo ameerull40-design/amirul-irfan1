@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azfar Nabil bin Shahfian | Portfolio</title>
+  <meta name="description" content="Portfolio of Azfar Nabil bin Shahfian — Information Management student at UiTM. Hobbies, achievements and memories.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6fb1'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='black' font-family='Arial' font-weight='700'%3EAN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Current time zone + live clock (uses the visitor's own device time zone) -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="tb-tz"><i class="live-dot" aria-hidden="true"></i><span>Time zone: <b id="clock-tz">detectingâ€¦</b></span></span>
+      <span class="tb-time"><span class="tb-date" id="clock-date"></span><b id="clock-time">--:--:--</b></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="index.html" class="brand" aria-label="Azfar Nabil — home">
+        <span class="brand-mark">AN</span>
+        <span class="brand-name">Azfar Nabil</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="hobby.html">Hobby</a></li>
+        <li><a href="achievement.html">Achievement</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="container hero">
+      <div class="hero-text reveal">
+       <p class="hero-hello">Hello, I'm</p>
+        <h1><span class="grad-text">Azfar Nabil</span> <span class="light">bin Shahfian</span></h1>
+        
+        <p>I'm an Information Management student at UiTM. When I'm not studying, you'll find me running, making flowers or relaxing with a game of CS2 or Minecraft.</p>
+        <div class="hero-cta">
+          <a href="achievement.html" class="btn btn-primary">View Achievement</a>
+          <a href="contact.html" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Your picture: replace images/image1.jpg with your own photo (keep the same file name). -->
+      <div class="hero-photo reveal d1">
+        <div class="photo" data-file="images/image1.jpg">
+          <img src="images/image1.jpg" alt="Portrait of Azfar Nabil bin Shahfian" width="800" height="1000">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPLORE ================= -->
+    <section class="section" style="padding-top: 30px;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Explore</span>
+          <h2>Take a look around my <span class="grad-text">portfolio</span></h2>
+          <p>Everything you need to know about me, what I enjoy and what I've achieved.</p>
+        </div>
+
+        <div class="explore-grid">
+          <a href="about.html" class="card reveal">
+            <span class="num grad-text">01</span>
+            <h3>About Me</h3>
+            <p>Who I am, what I enjoy and how I like to work.</p>
+            <span class="more">Read more <span>→</span></span>
+          </a>
+          <a href="hobby.html" class="card reveal d1">
+            <span class="num grad-text">02</span>
+            <h3>Hobby</h3>
+            <p>Running, CS2, Minecraft and making flowers — the things I love to do.</p>
+            <span class="more">See hobbies <span>→</span></span>
+          </a>
+          <a href="achievement.html" class="card reveal d2">
+            <span class="num grad-text">03</span>
+            <h3>Achievement</h3>
+            <p>Photos from the day I collected my prize.</p>
+            <span class="more">View achievement <span>→</span></span>
+          </a>
+          <a href="contact.html" class="card reveal d3">
+            <span class="num grad-text">04</span>
+            <h3>Contact</h3>
+            <p>Have a project or idea? Let's talk about it.</p>
+            <span class="more">Get in touch <span>→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-stack">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="achievement.html">Achievement</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="copyright">Copyright &copy; <span id="year">2026</span> &middot; Made by <strong>Amirul Irfan Hang Kasturi</strong></p>
+      <p class="copyright-sub">Developed to fulfill the requirement of <strong>IMD318</strong>.</p>
+    </div>
+  </footer>
+
+  <!-- Floating "Untukmu maniez" photos (filled in by js/main.js). Delete the line below to remove them. -->
+  <div class="love-layer" id="loveLayer" aria-hidden="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
